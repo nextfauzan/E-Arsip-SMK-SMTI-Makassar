@@ -1,0 +1,49 @@
+Aplikasi Web E-Arsip Dokumen SMK SMTI MKASSAR
+
+
+Input
+
+- Data dokumen (nama dokumen, tanggal, jenis dokumen)
+- File dokumen (PDF, DOCX, JPG, dll.)
+- Data pengguna (username, password, peran)
+- Kategori arsip
+- Metadata dokumen (deskripsi, nomor surat, asal dokumen)
+B. Proses:
+- Upload dan penyimpanan dokumen
+- Pengelompokan dan pengkategorian dokumen
+- Pencarian dan filter dokumen
+- Pengelolaan akun pengguna
+- Backup dan restore arsip
+- Kontrol akses sesuai peran
+
+
+Output
+
+- Dokumen tersimpan dalam sistem e-arsip
+- Laporan arsip berdasarkan kategori atau tanggal
+- Informasi hasil pencarian dokumen
+- Notifikasi status upload atau pembaruan dokumen
+- Hak akses pengguna terhadap dokumen
+
+Rancangan Menu
+
+A. Menu Utama:
+- Dashboard: Ringkasan arsip dan aktivitas terbaru
+- Arsip Dokumen: Upload, lihat, edit, hapus, dan unduh dokumen
+B. Submenu Arsip Dokumen:
+- Tambah Dokumen
+- Cari Dokumen
+- Kategori Dokumen
+- Riwayat Dokumen
+C. Menu Pengguna:
+- Manajemen Pengguna
+- Profil Pengguna
+- Ubah Password
+D. Menu Laporan:
+- Laporan Arsip per Kategori
+- Laporan Arsip per Tanggal
+- Cetak dan Ekspor Laporan
+E. Menu Pengaturan:
+- Pengaturan Sistem
+- Backup dan Restore
+- Hak Akses dan Peran
